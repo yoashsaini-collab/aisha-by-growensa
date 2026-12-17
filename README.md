@@ -8,17 +8,7 @@ AISHA is an Android AI calling platform for business conversations, calling camp
 
 ## Latest release
 
-**Build 136 · Android version `1.1.3-bridge-136`**
-
-Build 136 improves lead handling, campaign history and device readiness checks. See the [Build 136 release notes](https://github.com/yoashsaini-collab/aisha-by-growensa/releases/tag/v1.1.3-bridge-136).
-
-**Build 136 APK SHA-256:**
-
-```text
-120f29a539883e489c825d5db165e41845cdba34e82dd2e06b186c6d2eba46c0
-```
-
-Download the APK from the [official Growensa download page](https://growensa.com/aisha/licence/free-download). Compare the checksum above with the Build 136 APK. The release package is provided by Growensa rather than attached here.
+See [the latest public release notes](https://github.com/yoashsaini-collab/aisha-by-growensa/releases/latest) for the current documented build and its APK SHA-256 checksum. Download the signed APK from [Growensa](https://growensa.com/aisha/licence/free-download). The download link follows production; only compare a checksum with the same build number.
 
 ## What AISHA does
 
@@ -30,15 +20,9 @@ Download the APK from the [official Growensa download page](https://growensa.com
 
 AISHA's calling features depend on the phone model, Android version, permissions, carrier and required device services. Review the [device compatibility guide](https://growensa.com/aisha/compatibility/) and [setup documentation](https://growensa.com/aisha/support/) before use. The browser demo demonstrates the conversation experience; it does not test cellular calling or a particular phone's audio path.
 
-## Build 136 highlights
+## Release history
 
-- Improved Hindi and Hinglish opt-out detection and consent handling.
-- Improved lead classification and callback follow-up handling.
-- Fixed duplicate or incomplete call history entries and improved call-duration accuracy in Excel reports.
-- Preserved Unicode, phone numbers and line breaks in Excel exports.
-- Improved device readiness checks to help identify setup issues before calling.
-
-For the complete record, see the [Build 136 release notes](https://github.com/yoashsaini-collab/aisha-by-growensa/releases/tag/v1.1.3-bridge-136).
+[Browse all public release notes](https://github.com/yoashsaini-collab/aisha-by-growensa/releases). This repository does not host APKs or proprietary application source.
 
 ## Installation and update
 
